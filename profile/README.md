@@ -18,9 +18,9 @@ We utilize a modern stack to build robust and scalable applications:
 
 - **Frontend:** HTML5, CSS3, JavaScript, React.js, Bootstrap / Tailwind CSS
 - **Backend & Frameworks:** PHP, Laravel
-- **Databases & Systems:** MySQL
+- **Databases & Systems:** MySQL, MariaDB
 - **Tools & Workflow:** Git, GitHub, XAMPP, Visual Studio Code, Antigravity
-- **Deployement & Infrastructure:** Linux, Apache
+- **Deployement & Infrastructure:** Linux, Apache, Nginx
 - **Cloud & Hosting:** AWS, On Premise
 - **AI Tools:** ChatGPT, Gemini
 
